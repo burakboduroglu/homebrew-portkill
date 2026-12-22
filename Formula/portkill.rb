@@ -1,8 +1,8 @@
 class Portkill < Formula
   desc "Kill processes listening on TCP ports"
   homepage "https://github.com/burakboduroglu/portkill"
-  url "https://github.com/burakboduroglu/portkill/releases/download/v0.4.6/portkill-0.4.6.tgz"
-  sha256 "d16926d701737f196ec33fa7a4502675eb128d4492c288d2c05586a041161d33"
+  url "https://github.com/burakboduroglu/portkill/releases/download/v0.5.0/portkill-0.5.0.tgz"
+  sha256 "ad526dbf89f6ec29614a682bace3c6c4a1a4c877656105a318ab3596b3e4bd3a"
   license "MIT"
 
   depends_on "node"
