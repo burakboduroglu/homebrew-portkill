@@ -43,9 +43,12 @@ brew link --overwrite portkill --dry-run
 
 ## Updating the formula
 
-Releases are cut in the [portkill](https://github.com/burakboduroglu/portkill)
-repository: pushing a `vX.Y.Z` tag runs a workflow that publishes to npm,
-creates the GitHub release, and attaches the tarball as `portkill-X.Y.Z.tgz`.
+Releases are cut by [release-please](https://github.com/googleapis/release-please)
+in the [portkill](https://github.com/burakboduroglu/portkill) repository.
+Merging its release pull request creates the tag and the GitHub release, then
+the release workflow publishes to npm and attaches the tarball as
+`portkill-X.Y.Z.tgz`. The full flow is in
+[RELEASE.md](https://github.com/burakboduroglu/portkill/blob/main/RELEASE.md).
 
 That workflow's run summary prints the two lines this formula needs. Copy them
 into `Formula/portkill.rb`:
