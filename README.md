@@ -1,4 +1,19 @@
-# Homebrew Tap for portkill
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/burakboduroglu/portkill/main/assets/portkill-logo.svg" alt="portkill logo" width="130">
+
+# homebrew-portkill
+
+**Homebrew tap for portkill: free stuck TCP ports in one command.**
+
+[**Install →**](#install)
+
+[![License](https://img.shields.io/badge/license-MIT-000?style=flat-square)](https://github.com/burakboduroglu/portkill/blob/main/LICENSE)
+![Homebrew](https://img.shields.io/badge/Homebrew-tap-000?style=flat-square&logo=homebrew)
+
+</div>
+
+---
 
 This repository contains the Homebrew Formula for [portkill](https://github.com/burakboduroglu/portkill), a CLI that kills processes listening on TCP ports on macOS and Linux.
 
@@ -72,3 +87,7 @@ To compute a checksum by hand:
 ```bash
 shasum -a 256 portkill-X.Y.Z.tgz
 ```
+
+<div align="center">
+  <sub>Built by <a href="https://github.com/burakboduroglu">Burak Boduroğlu</a></sub>
+</div>
